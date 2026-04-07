@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solon | IT Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-mode">
+
+    <nav id="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-logo">SL</div>
+            <p id="visitor-greeting">Guest_User</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">01. Profile</a></li>
+            <li><a href="#education">02. Education</a></li>
+            <li><a href="#skills">03. Stack</a></li>
+            <li><a href="#projects">04. Work</a></li>
+            <li><a href="#contact">05. Connect</a></li>
+        </ul>
+        <div id="theme-switch-wrapper"></div>
+    </nav>
+
+    <main class="main-content">
+        <header class="hero-section centered-header">
+            <div class="profile-glow">
+                <img src="assets/cat.jpg" alt="Solon" id="profile-img">
+            </div>
+            <h1 id="welcome-msg">Solon</h1>
+            <p class="tagline">Information Technology Student & Web Developer</p>
+        </header>
+
+        <section id="about" class="glass-card">
+            <div class="card-header"><span class="dot"></span><span class="dot"></span></div>
+            <h2>> whoami</h2>
+            <p>I am an IT student based in <strong>Cagayan de Oro</strong>, specializing in building robust web systems. I bridge the gap between technical complexity and user-centric design.</p>
+            <button id="toggle-bio" class="btn-primary">View Core Values</button>
+            <div id="extra-bio" class="hidden-content" style="display: none; margin-top: 20px;">
+                <p>Focused on leveraging <strong>Laravel</strong> and <strong>MariaDB</strong> to create scalable local solutions.</p>
+            </div>
+        </section>
+
+        <section id="education" class="glass-card">
+            <h2>> education</h2>
+            <div class="edu-item">
+                <h3>BS in Information Technology</h3>
+                <p>University of Science and Technology of Southern Philippines (USTP)</p>
+                <span class="date-tag">2023 — Present</span>
+            </div>
+        </section>
+
+        <section id="skills" class="glass-card">
+            <h2>> tech_stack</h2>
+            <div class="skills-container">
+                <ul id="backend-list">
+                    <li>PHP / Laravel</li>
+                    <li>SQL & MariaDB Optimization</li>
+                    <li>Linux Server Admin</li>
+                </ul>
+                <div class="skill-adder">
+                    <input type="text" id="new-skill" placeholder="New skill...">
+                    <button id="add-skill-btn" class="btn-primary">Append</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="glass-card">
+            <h2>> key_projects</h2>
+            <div class="project-grid">
+                <div class="project-tile">
+                    <span class="tile-category">System</span>
+                    <h3>Smart Study Pod</h3>
+                    <p>Automated revenue models for urban student hubs in CDO.</p>
+                </div>
+                <div class="project-tile">
+                    <span class="tile-category">Database</span>
+                    <h3>Index Optimizer</h3>
+                    <p>B-Tree performance scaling on 1,000+ employee records.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="glass-card">
+            <h2>> contact_init</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Message" rows="4" required></textarea>
+                <button type="submit" class="btn-glow">Execute Send</button>
+            </form>
+            <p id="form-feedback" style="display:none;"></p>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
